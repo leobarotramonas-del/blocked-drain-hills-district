@@ -2105,5 +2105,118 @@
     "image": "/images/blog-w06-06-3-featured.webp",
     "width": 640,
     "height": 854
+  },
+  {
+    "site": 5,
+    "category": "Stormwater drains",
+    "serviceSlug": "stormwater-drains",
+    "photo": 55,
+    "seoTitle": "Castle Hill Stormwater Overflow After Leaf Clearing",
+    "description": "A Castle Hill stormwater drain still overflows after leaves are cleared? Find what lies beyond the grate and how a drain inspection should guide repair.",
+    "imageAlt": "Stormwater pit with sediment below the grate",
+    "caption": "Clearing leaves from a grate is only the first check when stormwater continues to overflow.",
+    "introduction": "<p>If a Castle Hill stormwater drain still overflows after its leaves are cleared, the restriction may be in the pit outlet, a buried pipe or a shared downstream connection. The surface can look clean while silt, roots or a damaged section holds water below. Note whether other drains rise too, and have the line traced before assuming another round of surface cleaning will work.</p>",
+    "takeaways": [
+      "A clean grate does not prove the buried line is clear.",
+      "Record whether the pit fills from below or water runs past it.",
+      "Standing water after rain can point to an outlet or fall problem.",
+      "Permanent repair needs a located defect, not a guess from the puddle."
+    ],
+    "faqs": [
+      [
+        "Why does a clean grate still overflow?",
+        "The pit outlet or connected underground pipe may be restricted."
+      ],
+      [
+        "Can silt remain below visible leaves?",
+        "Yes. Fine sediment can settle in the pit and outlet."
+      ],
+      [
+        "Should I put a hose down the drain?",
+        "Avoid adding water to a drain already backing up."
+      ],
+      [
+        "Can tree roots cause this pattern?",
+        "They can enter a damaged pipe, but inspection should confirm it."
+      ],
+      [
+        "What if water runs past the grate?",
+        "Surface fall or grate position may also need assessment."
+      ],
+      [
+        "Why does the pit hold water the next day?",
+        "The outlet may be blocked, low or poorly graded."
+      ],
+      [
+        "Will a camera work in a full pipe?",
+        "The line may need clearing first so footage is useful."
+      ],
+      [
+        "Can jetting repair a broken pipe?",
+        "No. It can remove debris but not restore a structural defect."
+      ],
+      [
+        "Should nearby downpipes be checked?",
+        "Yes. They may share the same outlet or add flow during rain."
+      ],
+      [
+        "What should the quote include?",
+        "The traced route, finding, proposed access, repair and flow test."
+      ]
+    ],
+    "body": "<h2 id=\"check-how-the-overflow-begins\">Check how the overflow begins</h2><p>During the next rain, observe from a safe place whether water backs up through the drain or simply runs over the surface without entering it. The first pattern suggests the pit or pipe cannot discharge; the second may involve surface grading or a poorly placed grate. Photograph the point of first overflow, then compare the pit after the rain. Do not lift a heavy cover or enter floodwater. This distinction stops a buried pipe repair being chosen for a surface drainage problem.</p><h2 id=\"look-below-the-surface-grate\">Look below the surface grate</h2><p>Leaves on a grate are easy to see and remove safely after rain, but silt can settle in the bottom of the pit and at its outlet. If a visible pit can be inspected safely without opening a heavy lid, note whether water sits above the outlet. Do not push debris farther into a pipe. A clean surface with persistent standing water is a reason to check the outlet and connecting line, not to add more surface grates.</p><h2 id=\"map-the-downstream-route\">Map the downstream route</h2><p>Ask whether the garden drain joins a downpipe, driveway pit or another stormwater branch. Several points overflowing together may share a downstream obstruction. A single pit that stays wet may have a local outlet defect. The route can be uncertain on properties with landscaping changes or old drainage work. A specialist can locate access points before jetting or excavation. The visible wet patch marks where water escapes, not necessarily where a pipe is damaged.</p><h2 id=\"use-clearing-and-camera-inspection-in-sequence\">Use clearing and camera inspection in sequence</h2><p>Jetting can remove sand, leaves and other loose debris. A camera check afterward can show whether the pipe is clear enough to inspect and whether there is root entry, a displaced joint, collapse or a sag holding water. Ask for the location and limits of any finding. A pipe that remains full may make footage incomplete. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> covers regulated work.</p><h2 id=\"separate-temporary-relief-from-lasting-repair\">Separate temporary relief from lasting repair</h2><p>A cleaned pit may work for the next light shower while a structural fault remains. If debris quickly returns, ask where it enters and whether a broken pipe or open joint is admitting soil. Anton’s Plumbing & Gas gives broader <a href=\"https://antonsplumbingandgas.com.au/blocked-stormwater-pipe-solutions-for-better-home-drainage/\">stormwater pipe guidance</a>; the Hills District stormwater service is the local booking route here. A repair recommendation should follow actual footage and levels, not a fixed preference for relining or excavation.</p><h2 id=\"keep-evidence-for-the-next-storm\">Keep evidence for the next storm</h2><p>Request before and after photos, any useful camera footage, and a flow test. Ask the contractor to distinguish pit cleaning, pipe clearing and repair costs. If paving or garden beds must be opened, confirm access and reinstatement. After the work, monitor the drain in a normal rainfall event and note whether the pit empties afterward. If it still holds water, return to the outlet level and pipe fall question rather than assuming more leaves appeared overnight.</p>",
+    "conclusion": "When leaves are gone and the drain still overflows, the next useful check is below the grate. Trace the outlet and match any repair to a documented fault.",
+    "ctaAnchor": "Castle Hill stormwater drain service",
+    "ctaTail": "Tell Blocked Drains Hills District whether the pit fills from below and how long water remains after rain.",
+    "check": [
+      "Overflow direction",
+      "Does water rise out of the pit, or run across the surface without entering it?"
+    ],
+    "id": "W07-06-1",
+    "title": "A Castle Hill Stormwater Drain Overflows After Leaves Are Cleared: What Lies Downstream?",
+    "slug": "a-castle-hill-stormwater-drain-overflows-after-leaves-are-cleared-what-lies-downstream",
+    "date": "2026-12-02",
+    "updatedDate": "2026-12-02",
+    "indexPath": "/blog/",
+    "path": "/blog/a-castle-hill-stormwater-drain-overflows-after-leaves-are-cleared-what-lies-downstream/",
+    "service": "/services/stormwater-drains",
+    "serviceURL": "/services/stormwater-drains/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "check-how-the-overflow-begins",
+        "label": "Check how the overflow begins"
+      },
+      {
+        "depth": 2,
+        "id": "look-below-the-surface-grate",
+        "label": "Look below the surface grate"
+      },
+      {
+        "depth": 2,
+        "id": "map-the-downstream-route",
+        "label": "Map the downstream route"
+      },
+      {
+        "depth": 2,
+        "id": "use-clearing-and-camera-inspection-in-sequence",
+        "label": "Use clearing and camera inspection in sequence"
+      },
+      {
+        "depth": 2,
+        "id": "separate-temporary-relief-from-lasting-repair",
+        "label": "Separate temporary relief from lasting repair"
+      },
+      {
+        "depth": 2,
+        "id": "keep-evidence-for-the-next-storm",
+        "label": "Keep evidence for the next storm"
+      }
+    ],
+    "words": 860,
+    "image": "/images/blog-w07-06-1-featured.webp",
+    "width": 640,
+    "height": 640
   }
 ]
