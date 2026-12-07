@@ -2331,5 +2331,118 @@
     "image": "/images/blog-w07-06-2-featured.webp",
     "width": 800,
     "height": 603
+  },
+  {
+    "site": 5,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": 50,
+    "seoTitle": "Cherrybrook Sewer Joint Offset | Repair Options",
+    "description": "A Cherrybrook sewer camera finds an offset joint? Compare clearing, relining and excavation using the opening, shape and blockage history.",
+    "imageAlt": "Exposed drainage pipe junction before repair",
+    "caption": "The amount of joint movement matters when choosing a repair.",
+    "introduction": "<p>An offset sewer joint in Cherrybrook means two pipe ends no longer align fully. A camera should show how much of the opening remains, whether roots or debris catch there and whether the pipe has moved. Clearing may restore flow temporarily, but it will not realign the joint. Relining or excavation needs a suitability assessment based on the actual geometry and access.</p>",
+    "takeaways": [
+      "Ask for footage that shows the joint from both directions where possible.",
+      "Record blockage and root history.",
+      "Do not treat jetting as a structural repair.",
+      "Choose relining or excavation from pipe shape and access evidence."
+    ],
+    "faqs": [
+      [
+        "What is an offset joint?",
+        "The connected pipe ends are no longer aligned."
+      ],
+      [
+        "Can jetting straighten it?",
+        "No. Jetting clears deposits but does not move the pipe back."
+      ],
+      [
+        "Does every offset need excavation?",
+        "No. The method depends on size, stability and access."
+      ],
+      [
+        "Can a liner bridge an offset?",
+        "Only if the pipe is suitable and the installer can preserve flow and junctions."
+      ],
+      [
+        "Why do roots collect there?",
+        "A gap can allow root entry and catch material."
+      ],
+      [
+        "What camera evidence matters?",
+        "The visible opening, distance, orientation and nearby pipe condition."
+      ],
+      [
+        "Should the pipe be cleared first?",
+        "Sometimes, so the camera can see the full defect safely."
+      ],
+      [
+        "Could ground movement be involved?",
+        "It can be; site and pipe conditions need assessment."
+      ],
+      [
+        "What if the line still drains?",
+        "Record the defect and symptoms before choosing monitoring or repair."
+      ],
+      [
+        "How is a repair checked?",
+        "A completion inspection should show flow path and connections."
+      ]
+    ],
+    "body": "<h2 id=\"see-the-entire-joint-before-choosing-a-method\">See the entire joint before choosing a method</h2><p>Request footage approaching and passing the offset, with a distance reference from the access opening. The camera should show the remaining flow path, any exposed edge and nearby cracks or deformation. A single paused frame can make the displacement look larger or smaller than it is. Ask whether the camera could traverse the joint; inability to pass is useful evidence but may also reflect debris or camera size.</p><h2 id=\"relate-the-defect-to-the-blockage-history\">Relate the defect to the blockage history</h2><p>A partly open joint may catch wipes and debris or admit roots. Record how often the sewer has blocked, which fixtures back up and whether clearing produced a durable result. If the line was just jetted, a clear camera view may reveal the structure that caused recurring obstruction. The <a href=\"https://blockeddrainshillsdistrict.com.au/services/cctv-drain-inspections/\">Cherrybrook camera inspection service</a> should provide the evidence needed to define the next step, not just name a repair product.</p><h2 id=\"understand-what-clearing-can-and-cannot-do\">Understand what clearing can and cannot do</h2><p>High-pressure cleaning may remove roots or deposits and restore immediate flow. It does not straighten two misaligned pipe ends or close an opening. Ask whether a follow-up camera run shows the same offset after cleaning. If the pipe remains safe to use, monitoring may be discussed; if it repeatedly catches material, a permanent repair needs consideration. Avoid repeated clearing without documenting whether the structural problem is worsening.</p><h2 id=\"assess-relining-suitability\">Assess relining suitability</h2><p>A liner needs enough usable bore and a sound route through the defect. The contractor should explain how the offset affects liner shape, how branch connections will be reopened and how the result will be inspected. A severe step, collapse or unstable surrounding pipe may make relining unsuitable. The decision cannot be made from a metre price alone. Related <a href=\"https://antonsplumbingandgas.com.au/service/drain-camera-inspection/\">Sydney drain camera guidance</a> explains why locating a defect before choosing a method matters.</p><h2 id=\"know-when-excavation-may-be-clearer\">Know when excavation may be clearer</h2><p>For a short severely displaced section, excavation can expose and replace the faulty joint directly. Scope depends on depth, paving, access, other services and the length of sound pipe on either side. Ask for the measured location, proposed cut points and reinstatement inclusions. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">drainage licensing guidance</a> applies to regulated sewer drain repairs. If the fault may be near the public connection, <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">check responsibility with Sydney Water</a> before work begins.</p><h2 id=\"verify-the-repaired-flow-path\">Verify the repaired flow path</h2><p>After any structural repair, request a clear view of the original fault location and nearby junctions where accessible. The completion record should state what was repaired, what remained outside the scope and how normal flow was tested. Keep the before-and-after footage. If future blockages occur, those records help distinguish a repeat fault from a new issue elsewhere.</p>",
+    "conclusion": "An offset joint needs a geometry-based decision. Clearing can restore flow, while relining or excavation should follow footage, access and connection checks.",
+    "ctaAnchor": "Cherrybrook CCTV sewer inspection",
+    "ctaTail": "Tell Blocked Drains Hills District how often the line has blocked and whether roots were found.",
+    "check": [
+      "Joint decision",
+      "How open is the joint, has it blocked before, and can the camera pass it?"
+    ],
+    "id": "W07-06-3",
+    "title": "A Cherrybrook Sewer Camera Finds a Joint Offset: Clear, Reline or Excavate?",
+    "slug": "a-cherrybrook-sewer-camera-finds-a-joint-offset-clear-reline-or-excavate",
+    "date": "2026-12-07",
+    "updatedDate": "2026-12-07",
+    "indexPath": "/blog/",
+    "path": "/blog/a-cherrybrook-sewer-camera-finds-a-joint-offset-clear-reline-or-excavate/",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "see-the-entire-joint-before-choosing-a-method",
+        "label": "See the entire joint before choosing a method"
+      },
+      {
+        "depth": 2,
+        "id": "relate-the-defect-to-the-blockage-history",
+        "label": "Relate the defect to the blockage history"
+      },
+      {
+        "depth": 2,
+        "id": "understand-what-clearing-can-and-cannot-do",
+        "label": "Understand what clearing can and cannot do"
+      },
+      {
+        "depth": 2,
+        "id": "assess-relining-suitability",
+        "label": "Assess relining suitability"
+      },
+      {
+        "depth": 2,
+        "id": "know-when-excavation-may-be-clearer",
+        "label": "Know when excavation may be clearer"
+      },
+      {
+        "depth": 2,
+        "id": "verify-the-repaired-flow-path",
+        "label": "Verify the repaired flow path"
+      }
+    ],
+    "words": 775,
+    "image": "/images/blog-w07-06-3-featured.webp",
+    "width": 640,
+    "height": 854
   }
 ]
