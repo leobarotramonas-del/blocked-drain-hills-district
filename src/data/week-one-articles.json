@@ -2664,5 +2664,118 @@
     "width": 960,
     "height": 1280,
     "words": 719
+  },
+  {
+    "site": 5,
+    "category": "Drain repairs",
+    "serviceSlug": "drain-repairs",
+    "photo": "blog-content/week-08/friday-6-diagram.svg",
+    "seoTitle": "Dural Stormwater Leak Under Lawn | Locate Repair",
+    "description": "A Dural lawn stays wet above a stormwater run? Trace the pipe and outlet, locate the leak and scope a short repair before digging.",
+    "imageAlt": "Illustrative stormwater pipe leak location steps",
+    "caption": "Illustration: map the run and confirm the defect before opening the lawn.",
+    "introduction": "<p>A wet patch over a Dural stormwater pipe may suggest a leaking joint or damaged section, but surface runoff and poor soil drainage can look similar. Note when the patch appears, trace the inlet and outlet, and have the pipe inspected before digging. A short repair can only be scoped once the defect and access are located. Keep heavy loads off visibly soft ground and do not excavate beside unknown services.</p>",
+    "takeaways": [
+      "Compare the wet patch with recent rain and inlet flow.",
+      "Map the stormwater route before excavation.",
+      "Locate the defect, depth and nearby services.",
+      "Include lawn reinstatement in the repair scope."
+    ],
+    "faqs": [
+      [
+        "Does wet grass prove a broken stormwater pipe?",
+        "No. Runoff, irrigation and ground conditions can also cause it."
+      ],
+      [
+        "Can a camera see a leaking joint?",
+        "It may show an open joint or damage when the pipe is accessible and visible."
+      ],
+      [
+        "Should the pipe be jetted first?",
+        "Only if appropriate for its condition and inspection plan."
+      ],
+      [
+        "How is the location marked?",
+        "A contractor may use plans, a camera locator and measured access points."
+      ],
+      [
+        "Can only one section be repaired?",
+        "Sometimes, if the surrounding pipe is sound and accessible."
+      ],
+      [
+        "Will the grass be restored?",
+        "Confirm turf, soil and settlement allowances in the quote."
+      ],
+      [
+        "What if the pipe runs near a tree?",
+        "Discuss roots and excavation access before choosing a route."
+      ],
+      [
+        "Could irrigation cause the patch?",
+        "Yes. Compare when irrigation runs and isolate it for assessment."
+      ],
+      [
+        "Should I dig at the wettest spot?",
+        "No. Water can travel before reaching the surface."
+      ],
+      [
+        "What should I keep after repair?",
+        "Photos of the open pipe, test results and a location sketch."
+      ]
+    ],
+    "body": "<h2 id=\"establish-when-the-lawn-gets-wet\">Establish when the lawn gets wet</h2><p>Record rainfall and any irrigation cycle before treating the patch as a stormwater leak. Check whether a downpipe, pit or surface channel sends water toward the area. A wet patch that appears only after one inlet flows gives a useful clue. If the ground has settled or feels unstable, keep people and vehicles away. Do not assume the pipe lies directly beneath the wettest turf; water can move sideways through soil.</p><h2 id=\"trace-the-actual-pipe-run\">Trace the actual pipe run</h2><p>Ask for available drainage plans, identify accessible pits and locate the outlet. A contractor can use a camera and locator where the pipe permits, or controlled water testing to relate an inlet to the wet area. Record the starting access point and measured distance. The route may cross garden beds or paving before reaching the lawn. A sketch prevents a repair crew from opening a broad area just because the surface is damp.</p><h2 id=\"confirm-a-defect-before-choosing-repair\">Confirm a defect before choosing repair</h2><p>A camera may show an open joint, cracked wall, displacement or silt entry, but a clear picture does not always prove where water escapes. Compare video with the surface symptoms and any flow test. Ask whether the pipe beyond the suspected point was inspected. A short replacement is sensible only when the affected section can be defined and the adjacent pipe will support a sound connection. Otherwise a broader scope may be justified.</p><h2 id=\"plan-safe-access-and-restoration\">Plan safe access and restoration</h2><p>The <a href=\"https://blockeddrainshillsdistrict.com.au/services/drain-repairs/\">Dural drain repair service</a> can discuss location and excavation. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> covers regulated work. Before digging, identify other buried services and consider tree roots, fence footings and access for equipment. Ask the quote to separate pipe work, soil disposal, backfill, turf replacement and any later settlement repair. A repaired pipe under a poorly reinstated lawn is not a tidy handover.</p><h2 id=\"compare-a-local-section-with-the-whole-run\">Compare a local section with the whole run</h2><p>One damaged joint may allow a targeted repair. Repeated defects, poor grade or widespread pipe deterioration can change the recommendation. Ask for inspection evidence of each affected section and why the proposed length is enough. A quote should identify pipe size, connection points and the route of the repaired section without relying on a vague “under the lawn” description. If the outlet is also blocked, repairing one joint may not restore drainage.</p><h2 id=\"check-flow-before-closing-the-ground\">Check flow before closing the ground</h2><p>With the repair exposed, ask for photographs of both connections and a recorded location. A controlled flow check should demonstrate that water travels through the repaired run and reaches the expected outlet. Once backfilled, keep the route sketch and note the reinstatement date. Watch the area during later rain. Persistent wetness may reflect drying soil, but a fresh recurring flow pattern warrants follow-up with the repair record.</p>",
+    "conclusion": "The wet patch points to an area worth investigating. Trace and confirm the defective section before planning a short excavation.",
+    "ctaAnchor": "Dural stormwater pipe repairs",
+    "ctaTail": "Tell Blocked Drains Hills District which inlet flows before the lawn becomes wet.",
+    "check": [
+      "Wet-patch route",
+      "Which inlet and outlet are connected to the suspected pipe beneath the lawn?"
+    ],
+    "id": "W08-06-3",
+    "title": "A Dural Stormwater Pipe Leaks Beneath the Lawn: How Do You Locate a Short Repair?",
+    "slug": "a-dural-stormwater-pipe-leaks-beneath-the-lawn-how-do-you-locate-a-short-repair",
+    "date": "2026-12-11",
+    "updatedDate": "2026-12-11",
+    "indexPath": "/blog/",
+    "path": "/blog/a-dural-stormwater-pipe-leaks-beneath-the-lawn-how-do-you-locate-a-short-repair/",
+    "service": "/services/drain-repairs",
+    "serviceURL": "/services/drain-repairs/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "establish-when-the-lawn-gets-wet",
+        "label": "Establish when the lawn gets wet"
+      },
+      {
+        "depth": 2,
+        "id": "trace-the-actual-pipe-run",
+        "label": "Trace the actual pipe run"
+      },
+      {
+        "depth": 2,
+        "id": "confirm-a-defect-before-choosing-repair",
+        "label": "Confirm a defect before choosing repair"
+      },
+      {
+        "depth": 2,
+        "id": "plan-safe-access-and-restoration",
+        "label": "Plan safe access and restoration"
+      },
+      {
+        "depth": 2,
+        "id": "compare-a-local-section-with-the-whole-run",
+        "label": "Compare a local section with the whole run"
+      },
+      {
+        "depth": 2,
+        "id": "check-flow-before-closing-the-ground",
+        "label": "Check flow before closing the ground"
+      }
+    ],
+    "words": 805,
+    "image": "/images/blog-w08-06-3-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
