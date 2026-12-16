@@ -2890,5 +2890,123 @@
     "image": "/images/blog-w09-06-1-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 5,
+    "category": "CCTV drain inspections",
+    "serviceSlug": "cctv-drain-inspections",
+    "photo": "blog-content/week-09/wednesday-6-diagram.svg",
+    "seoTitle": "Preparing for a CCTV Drain Inspection in Dural | Access Points That Matter",
+    "description": "Planning a Dural CCTV drain inspection? Identify safe access, records and the symptom timeline so the footage answers the right question.",
+    "imageAlt": "Illustrated checklist of drain camera entry point, direction and viewed length",
+    "caption": "Illustration: a useful CCTV report records where the camera entered and what it could see.",
+    "introduction": "<p>A CCTV drain inspection is only as useful as the access point and the section the camera can actually travel. Before a Dural visit, locate visible inspection openings, gather old drain plans and note which fixture backs up first. We would ask what question the footage must answer: a recurring obstruction, a suspected broken pipe or an unknown route. That determines the entry and what a complete report should record.</p>",
+    "takeaways": [
+      "Locate visible caps without opening a backed-up drain.",
+      "Collect earlier plans, footage and repair invoices.",
+      "Record which fixtures are affected and when.",
+      "Ask for entry point, direction and viewed length in the report."
+    ],
+    "faqs": [
+      [
+        "Can a camera enter any drain?",
+        "No. Access, pipe size, water level and obstruction affect the route."
+      ],
+      [
+        "Should I open an inspection cap?",
+        "Avoid opening one while wastewater may be pressurised or backing up."
+      ],
+      [
+        "Can the camera see through standing water?",
+        "The view may be limited; the operator should say what was not visible."
+      ],
+      [
+        "Must the line be cleared first?",
+        "Sometimes, but the access and blockage should be assessed before jetting."
+      ],
+      [
+        "What if there is no visible opening?",
+        "Alternative access may exist; a buried point should not be guessed at."
+      ],
+      [
+        "Will footage prove a pipe is broken?",
+        "It can show visible defects in the section reached, not unseen pipe."
+      ],
+      [
+        "Can a toilet be an entry?",
+        "It may be possible after professional assessment of the layout."
+      ],
+      [
+        "What records should I keep?",
+        "Video, entry location, distance, findings and unviewed sections."
+      ],
+      [
+        "Does a clean camera view rule out all faults?",
+        "No. It only describes the line that was actually seen."
+      ],
+      [
+        "Who should arrange the work?",
+        "The owner or manager should coordinate access and a suitably licensed drainage professional."
+      ]
+    ],
+    "body": "<h2 id=\"define-the-question-before-the-camera-arrives\">Define the question before the camera arrives</h2><p>Write down whether the concern is repeated blockage, a slow drain, an overflow after rain or a suspected damaged section. List which fixtures were in use when the symptom appeared. A camera used from the wrong branch may show a clear pipe while missing the affected run. Our preferred brief is a specific starting point and a decision the footage should inform, such as whether clearing is sufficient or a local repair needs consideration.</p><h2 id=\"find-records-and-visible-access\">Find records and visible access</h2><p>Gather property drainage plans, earlier camera reports, invoices noting distances and photos of prior excavation. Walk accessible areas and photograph visible caps, gully points and pits without removing covers. Do not dig at a guessed point; services and foundations may be close. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licensing guidance</a> confirms regulated drainage work needs the right licence or certificate. Give the operator both confirmed records and your uncertainties so the entry plan is honest.</p><h2 id=\"understand-the-limits-of-the-footage\">Understand the limits of the footage</h2><h3 id=\"entry-and-direction\">Entry and direction</h3><p>The report should name the opening used and the direction of travel. A camera entering a branch may not reach the main line or suspected junction.</p><h3 id=\"distance-and-visibility\">Distance and visibility</h3><p>Ask for the distance viewed and why the camera stopped. Standing water, heavy deposits, a tight bend or obstruction can obscure a defect. A claim that the “drain is fine” is too broad when part of the route was not seen.</p><h2 id=\"coordinate-clearing-with-inspection\">Coordinate clearing with inspection</h2><p>If a drain is blocked, the operator may need to restore flow before meaningful footage can be taken. Ask whether a camera pass is planned before or after cleaning and how a suspected defect will be located from the surface. Sydney Water’s <a href=\"https://www.sydneywater.com.au/faults-works/wastewater-blockages.html\">wastewater blockage guidance</a> explains that responsibility depends on the fault location. The footage and measured position are therefore useful for both repair choices and determining whom to contact.</p><h2 id=\"keep-a-report-that-helps-the-next-plumber\">Keep a report that helps the next plumber</h2><p>Request the video or stills with dates, entry point, distance, junctions, observed defects and uninspected lengths. Ask what finding supports cleaning, repair or further access. If the camera cannot reach the target, agree the next safe access step rather than treating the visit as a complete diagnosis. Keep the files with the property records; a future blockage can be compared with a known route instead of starting from scratch.</p>",
+    "conclusion": "Good access and a clear inspection question turn camera footage into a useful repair decision. The report should also say exactly where the view ended.",
+    "ctaAnchor": "Dural CCTV drain inspection",
+    "ctaTail": "Share prior drain records and photos of visible access points before the visit.",
+    "check": [
+      "Camera brief",
+      "Which opening will be used, what run must be seen, and how will the viewed length be recorded?"
+    ],
+    "id": "W09-06-2",
+    "title": "Preparing for a CCTV Drain Inspection in Dural: Which Access Points Matter?",
+    "slug": "preparing-for-a-cctv-drain-inspection-in-dural-which-access-points-matter",
+    "date": "2026-12-16",
+    "updatedDate": "2026-12-16",
+    "indexPath": "/blog/",
+    "path": "/blog/preparing-for-a-cctv-drain-inspection-in-dural-which-access-points-matter/",
+    "service": "/services/cctv-drain-inspections",
+    "serviceURL": "/services/cctv-drain-inspections/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "define-the-question-before-the-camera-arrives",
+        "label": "Define the question before the camera arrives"
+      },
+      {
+        "depth": 2,
+        "id": "find-records-and-visible-access",
+        "label": "Find records and visible access"
+      },
+      {
+        "depth": 2,
+        "id": "understand-the-limits-of-the-footage",
+        "label": "Understand the limits of the footage"
+      },
+      {
+        "depth": 3,
+        "id": "entry-and-direction",
+        "label": "Entry and direction"
+      },
+      {
+        "depth": 3,
+        "id": "distance-and-visibility",
+        "label": "Distance and visibility"
+      },
+      {
+        "depth": 2,
+        "id": "coordinate-clearing-with-inspection",
+        "label": "Coordinate clearing with inspection"
+      },
+      {
+        "depth": 2,
+        "id": "keep-a-report-that-helps-the-next-plumber",
+        "label": "Keep a report that helps the next plumber"
+      }
+    ],
+    "words": 762,
+    "image": "/images/blog-w09-06-2-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
