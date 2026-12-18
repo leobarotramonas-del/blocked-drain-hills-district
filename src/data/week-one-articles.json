@@ -3008,5 +3008,123 @@
     "image": "/images/blog-w09-06-2-featured.webp",
     "width": 960,
     "height": 720
+  },
+  {
+    "site": 5,
+    "category": "Blocked stormwater drains",
+    "serviceSlug": "stormwater-drains",
+    "photo": "blog-content/week-09/friday-6-diagram.svg",
+    "seoTitle": "North Kellyville Stormwater Still Blocked After Pit Clearing",
+    "description": "A North Kellyville stormwater line stays blocked after the pit is cleaned? Trace the outlet and buried pipe before repeating the same clearing.",
+    "imageAlt": "Illustrated stormwater pit and downstream pipe investigation",
+    "caption": "Illustration: a clean pit does not prove the underground outlet is clear.",
+    "introduction": "<p>Cleaning a stormwater pit removes what you can reach in the chamber; it does not prove the buried outlet is open. If water still pools in North Kellyville, the next question is where it stops after leaving the pit. We would trace the pipe direction and inspect downstream access before repeating a pit clean. A camera or controlled flow test may help, depending on the pipe condition and weather.</p>",
+    "takeaways": [
+      "Keep people clear of flooded electrical areas.",
+      "Record which pit fills and where water should leave.",
+      "Check the downstream pipe and outlet, not only the pit basket.",
+      "Avoid digging from a guessed pipe route."
+    ],
+    "faqs": [
+      [
+        "Can a clean pit still overflow?",
+        "Yes. The underground outlet can be obstructed or damaged."
+      ],
+      [
+        "Should I remove the pit lid during rain?",
+        "Avoid unsafe lifting or reaching into a flooded pit."
+      ],
+      [
+        "What can block the line downstream?",
+        "Silt, roots, collapsed pipe or a blocked outlet are possibilities that require inspection."
+      ],
+      [
+        "Can a camera inspect stormwater pipe?",
+        "Often, if access and flow conditions allow a useful view."
+      ],
+      [
+        "Does a full pit mean the inlet is blocked?",
+        "Not necessarily; water may enter but fail to leave."
+      ],
+      [
+        "Should I dig where the lawn is wet?",
+        "No. Locate the pipe and other services first."
+      ],
+      [
+        "Can roof water be diverted onto the lawn?",
+        "Check the approved drainage arrangement before changing the discharge."
+      ],
+      [
+        "Who approves a new outlet?",
+        "Council or another authority may have requirements for the property and location."
+      ],
+      [
+        "What should the report show?",
+        "Pit location, outlet direction, inspected distance, obstruction and unviewed sections."
+      ],
+      [
+        "How do I know the repair worked?",
+        "The outlet and pit should be checked under a suitable controlled flow or later rain event."
+      ]
+    ],
+    "body": "<h2 id=\"separate-pit-debris-from-a-downstream-fault\">Separate pit debris from a downstream fault</h2><p>Note whether water enters the pit freely and whether it rises above the outlet. Remove only accessible surface litter without entering the chamber or lifting a heavy cover unsafely. The inlet may be clear while the buried outlet remains blocked. Photograph the pit, the water level and the intended discharge point. If water is close to electrical equipment or a building opening, prioritise safety and containment over investigation.</p><h2 id=\"trace-the-route-after-the-pit\">Trace the route after the pit</h2><h3 id=\"find-the-outlet-and-next-access\">Find the outlet and next access</h3><p>Use property plans, visible pits and downpipes to sketch the likely route. A line may turn, join another branch or discharge to an approved point. Do not assume the pipe runs straight across the lawn.</p><h3 id=\"inspect-the-restriction\">Inspect the restriction</h3><p>When conditions allow, a drainage specialist can inspect from a suitable entry. Ask for the camera distance, direction and visibility limit. We would want a specific defect or obstruction location before recommending excavation.</p><h2 id=\"avoid-a-repeat-clean-without-a-diagnosis\">Avoid a repeat clean without a diagnosis</h2><p>Clearing silt from the pit again may buy little time if the downstream pipe holds roots or has lost grade. Ask whether jetting, camera inspection or a local repair is justified by the evidence. A camera view after cleaning can show whether flow is restored or whether a section remains damaged. NSW <a href=\"https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/plumbing-draining-and-gasfitting\">draining licence guidance</a> applies to regulated drainage work. Do not put hands or tools into unknown buried services.</p><h2 id=\"check-where-stormwater-is-meant-to-go\">Check where stormwater is meant to go</h2><p>Keep the property’s approved outlet arrangement in mind. Do not redirect roof water to a neighbour or the public footpath simply because the buried line is blocked. The Hills Shire Council’s <a href=\"https://www.thehills.nsw.gov.au/Council/Contact-Us/Drainage-Issues\">drainage issues guidance</a> says property owners should maintain their roof drainage, stormwater pipes and outlet to a legal point of discharge. Compare the existing drainage plan with that point before proposing a different route. A repair to the old pipe and a new discharge design are different scopes.</p><h2 id=\"document-the-result\">Document the result</h2><p>After clearing or repair, record which section was reached, what was removed or replaced and whether the outlet flows. Ask for a short video or photos, especially if a section was buried again. At the next suitable rain event, check whether the same pit rises and whether water reaches the outlet. If it still does not, use the measured inspection limit to plan the next access point rather than starting over.</p>",
+    "conclusion": "A clean pit is only the start of the stormwater route. Find where water stops downstream before choosing the next clearing or repair.",
+    "ctaAnchor": "North Kellyville stormwater drain assessment",
+    "ctaTail": "Share pit photos, drainage plans and the rain conditions when it overflows.",
+    "check": [
+      "Downstream route",
+      "Where is the next access or approved outlet after the cleaned pit?"
+    ],
+    "id": "W09-06-3",
+    "title": "A North Kellyville Stormwater Line Is Still Blocked After the Pit Is Cleared: What Next?",
+    "slug": "a-north-kellyville-stormwater-line-is-still-blocked-after-the-pit-is-cleared-what-next",
+    "date": "2026-12-18",
+    "updatedDate": "2026-12-18",
+    "indexPath": "/blog/",
+    "path": "/blog/a-north-kellyville-stormwater-line-is-still-blocked-after-the-pit-is-cleared-what-next/",
+    "service": "/services/stormwater-drains",
+    "serviceURL": "/services/stormwater-drains/",
+    "ctaButton": "Call now for advice",
+    "headings": [
+      {
+        "depth": 2,
+        "id": "separate-pit-debris-from-a-downstream-fault",
+        "label": "Separate pit debris from a downstream fault"
+      },
+      {
+        "depth": 2,
+        "id": "trace-the-route-after-the-pit",
+        "label": "Trace the route after the pit"
+      },
+      {
+        "depth": 3,
+        "id": "find-the-outlet-and-next-access",
+        "label": "Find the outlet and next access"
+      },
+      {
+        "depth": 3,
+        "id": "inspect-the-restriction",
+        "label": "Inspect the restriction"
+      },
+      {
+        "depth": 2,
+        "id": "avoid-a-repeat-clean-without-a-diagnosis",
+        "label": "Avoid a repeat clean without a diagnosis"
+      },
+      {
+        "depth": 2,
+        "id": "check-where-stormwater-is-meant-to-go",
+        "label": "Check where stormwater is meant to go"
+      },
+      {
+        "depth": 2,
+        "id": "document-the-result",
+        "label": "Document the result"
+      }
+    ],
+    "words": 757,
+    "image": "/images/blog-w09-06-3-featured.webp",
+    "width": 960,
+    "height": 720
   }
 ]
