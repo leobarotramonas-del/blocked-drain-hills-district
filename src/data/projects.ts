@@ -1,6 +1,7 @@
 // Historical uploadDate uses the first asset release commit as the best available publication record.
 export interface Project { slug: string; title: string; caption: string; width: number; height: number; video?: string; poster?: string; duration?: number; image?: string; silent?: boolean; uploadDate?: string; link?: string; }
 export const projects: Project[] = [
+  { slug: 'freemans-reach-sewer-cctv', title: 'Blocked sewer CCTV inspection', caption: 'A camera still from a completed Antons blocked-sewer job in the Hawkesbury shows material inside the pipe. It is an example of wider-team work, not a Hills District site visit.', image: 'freemans-reach-sewer-cctv.webp', width: 900, height: 416 },
   { slug: 'hot-water-replacement', title: 'Hot-water replacement by the wider Antons team', caption: 'The wider Antons Plumbing & Gas team completed this hot-water replacement. The footage shows a grey storage cylinder beside a brick wall, with insulated pipework and valves visible.', width: 540, height: 960, video: 'hot-water-replacement.mp4', poster: 'hot-water-replacement.webp', duration: 8, silent: true, uploadDate: '2026-11-17T15:18:27+08:00', link: 'https://antonsplumbingandgas.com.au/service/hot-water-system-replacement/' },
   {
     "slug": "sewer-jetting",
